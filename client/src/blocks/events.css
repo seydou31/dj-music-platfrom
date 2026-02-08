@@ -1,0 +1,141 @@
+.events {
+  padding: 60px 20px;
+  min-height: 70vh;
+}
+
+.events__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.events__title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.events__subtitle {
+  color: #888;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.events__loading,
+.events__empty {
+  text-align: center;
+  padding: 80px 20px;
+  color: #888;
+  font-size: 18px;
+}
+
+.events__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 24px;
+}
+
+/* Event Card */
+.event-card {
+  background: #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.2s;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+}
+
+.event-card__date-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: rgba(108, 99, 255, 0.9);
+  border-radius: 6px;
+  padding: 8px 12px;
+  text-align: center;
+  z-index: 2;
+}
+
+.event-card__month {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.event-card__day {
+  display: block;
+  font-size: 24px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1;
+}
+
+.event-card__image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.event-card__image-placeholder {
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(135deg, #1a1a3e, #2a1a4e);
+}
+
+.event-card__content {
+  padding: 20px;
+}
+
+.event-card__title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.event-card__venue {
+  font-size: 15px;
+  color: #6c63ff;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.event-card__location,
+.event-card__time {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.event-card__desc {
+  font-size: 14px;
+  color: #aaa;
+  margin-top: 12px;
+  line-height: 1.5;
+}
+
+.event-card__ticket-btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 24px;
+  background: linear-gradient(135deg, #6c63ff, #5a52e0);
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.event-card__ticket-btn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .events__grid {
+    grid-template-columns: 1fr;
+  }
+}

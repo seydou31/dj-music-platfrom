@@ -1,0 +1,130 @@
+.player {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.player__play-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #6c63ff;
+  background: transparent;
+  color: #6c63ff;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+
+.player__play-btn:hover {
+  background: rgba(108, 99, 255, 0.1);
+}
+
+.player__play-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.player__play-btn_playing {
+  background: #6c63ff;
+  color: #fff;
+}
+
+.player__info {
+  min-width: 120px;
+}
+
+.player__title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.player__artist {
+  font-size: 12px;
+  color: #888;
+}
+
+.player__controls {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.player__time {
+  font-size: 12px;
+  color: #888;
+  min-width: 40px;
+  text-align: center;
+}
+
+.player__progress {
+  flex: 1;
+  height: 4px;
+  -webkit-appearance: none;
+  appearance: none;
+  background: #333;
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+}
+
+.player__progress::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #6c63ff;
+  cursor: pointer;
+}
+
+.player__volume {
+  width: 80px;
+}
+
+.player__volume-slider {
+  width: 100%;
+  height: 4px;
+  -webkit-appearance: none;
+  appearance: none;
+  background: #333;
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+}
+
+.player__volume-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #888;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .player {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .player__volume {
+    display: none;
+  }
+
+  .player__info {
+    min-width: auto;
+  }
+
+  .player__controls {
+    width: 100%;
+    order: 3;
+  }
+}
